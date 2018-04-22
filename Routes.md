@@ -4,13 +4,13 @@
    * `GET /api/users/:id` - get user
    * `POST /api/users` - sign up
 ### projects
-   * `GET /api/dashboard/:currentUserId` - get projects of current user
+   * `GET /api/projects` - get projects of current user
    * `GET /api/projects/:projectId` - get specific project
    * `POST /api/projects` - create new project
    * `DELETE /api/projects/:projectId` - remove project
 ### session (?)
    * `POST /api/session` - log in
-   * `DELETE /api/s+ession` - sign out
+   * `DELETE /api/session` - sign out
 ### commits
    * `POST /branches/:branchId/commits` - create new commit
 ### branches
@@ -23,7 +23,7 @@
    * `PUT /branches/:branchId/documents/:documentId` - edit document
    * `DELETE /branches/:branchId/documents/:documentId` - delete document
 ### revisions
-  
+
 ## Frontend Routes
 
    * `/` - splash page
