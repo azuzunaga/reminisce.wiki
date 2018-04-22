@@ -21,6 +21,7 @@ comment | not null
 projectId | not null, foreign key (references projects table)
 branchId | not null, foreign key (references branches table)
 createdAt | not null
+isAuto | notNull, boolean
 
 ## Revisions
 column name | details
