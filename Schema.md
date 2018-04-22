@@ -8,6 +8,8 @@ imageUrl | not null
 firstName | not null
 lastName | not null
 auth columns | not null
+activeBranches | object { branchId, projectId }
+
 
 ## Commits
 column name | details
