@@ -46,6 +46,7 @@ id | not null, primary key
 name | not null
 projectId | not null, foreign key (references projects table), **indexed**
 saves | array of ids (references saves table)
+documentOrder | ordered array of ids (references documents table)
 
 ## Projects
 column name | details
