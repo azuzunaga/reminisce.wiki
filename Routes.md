@@ -12,17 +12,16 @@
    * `POST /api/session` - log in
    * `DELETE /api/session` - sign out
 ### commits
-   * `POST /branches/:branchId/commits` - create new commit
+   * `POST /api/branches/:branchId/commits` - create new commit
+   * `GET /api/commits/:commitId` - show page for individual commits
 ### branches
-   * `GET /branches/:branchId/commits` - get commits associated with branch
-   * `POST /branches` - create new branch
-   * `
+   * `GET /api/branches/:branchId/commits` - get commits associated with branch
+   * `POST /api/branches` - create new branch
 ### documents
-   * `GET /branches/:branchId/documents/:documentId` - get document
-   * `POST /branches/:branchId/documents` - create new document
-   * `PUT /branches/:branchId/documents/:documentId` - edit document
-   * `DELETE /branches/:branchId/documents/:documentId` - delete document
-### revisions
+   * `GET /api/branches/:branchId/documents/:documentId` - get document
+   * `POST /api/branches/:branchId/documents` - create new document
+   * `PUT /api/branches/:branchId/documents/:documentId` - edit document
+   * `DELETE /api/branches/:branchId/documents/:documentId` - delete document
 
 ## Frontend Routes
 
@@ -30,6 +29,6 @@
    * `/login`
    * `/signup`
    * `/dashboard` - projects homepage
-   * `/projects/projectId` - project show page
+   * `/projects/projectId/branchId` - project show page
    * `/document/documentId` - document show page/edit page
    * `/document/new` - document creation page
