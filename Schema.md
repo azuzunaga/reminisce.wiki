@@ -19,9 +19,10 @@ userId | not null, foreign key (references users table)
 previousSaveId | not null, foreign key (references saves table)
 comment | not null
 projectId | not null, foreign key (references projects table)
-draftId | not null, foreign key (references draftes table)
+draftId | not null, foreign key (references drafts table)
 createdAt | not null
 isAuto | notNull, boolean
+revisionIds | array of revision ids (references revisions table)
 
 ## Revisions
 column name | details
