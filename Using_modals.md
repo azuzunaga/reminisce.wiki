@@ -18,5 +18,17 @@ const mapDispatchToProps = dispatch => {
   };
 };
 ```
-
 **Important**: the `openModal` action has to return an html / react element **and** the `openModal` argument needs to be a component
+
+To close the modal, add the following code (in this case the modal can also be closed clicking on an "X"):
+```js
+<div onClick={this.props.closeModal} className="close-x">X</div>
+```
+
+The `closeModal` action can also be used when submitting forms:
+```js
+handleSubmit(e) {
+    e.preventDefault();
+    this.props.processForm(user).then(this.props.closeModal);
+  }
+```
