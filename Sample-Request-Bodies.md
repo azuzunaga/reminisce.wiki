@@ -1,3 +1,25 @@
+## Saves
+```js
+{
+  save: {
+    name: "abc",
+    comment: "123",
+    draftId: "5adf71cff326761db0a05d98"
+  },
+  newRevs: [
+    {
+      body: "aljsdf",
+      title: "chapter11"
+    },
+    {
+      body: "aljsdf",
+      title: "chapter21"
+    }
+  ],
+  deletedRevIds: []
+}
+```
+
 ## Drafts
 ```js
 {
